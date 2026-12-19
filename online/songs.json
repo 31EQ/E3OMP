@@ -1,36 +1,4 @@
 {
   "version": 2,
-  "songs": [
-    {
-      "id": "neon_horizon",
-      "title": "Neon Horizon",
-      "artist": "Pulse Synth Lab",
-      "bpm": 122,
-      "durationMs": 88257,
-      "color": "#FF4FD8",
-      "cover": "covers\/neon_horizon.jpg",
-      "audio": "audio\/neon_horizon.ogg",
-      "charts": [
-        {
-          "difficulty": "NORMAL",
-          "level": 3,
-          "file": "charts\/neon_horizon_normal.json",
-          "notes": 259
-        },
-        {
-          "difficulty": "HARD",
-          "level": 7,
-          "file": "charts\/neon_horizon_hard.json",
-          "notes": 470
-        },
-        {
-          "difficulty": "EXTREME",
-          "level": 12,
-          "file": "charts\/neon_horizon_extreme.json",
-          "notes": 596
-        }
-      ],
-      "charter": "31_EQ"
-    }
-  ]
+  "songs": []
 }
