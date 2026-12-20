@@ -1,4 +1,26 @@
 {
   "version": 2,
-  "songs": []
+  "songs": [
+    {
+      "id": "u_mxv6xgdy",
+      "title": "obssEsiVER",
+      "artist": "こいさき",
+      "charter": "31_EQ",
+      "bpm": 200,
+      "durationMs": 141356,
+      "color": "#FF4FD8",
+      "cover": "covers\/u_mxv6xgdy.jpg",
+      "audio": "audio\/u_mxv6xgdy.wav",
+      "origin": "local",
+      "remoteId": "",
+      "charts": [
+        {
+          "difficulty": "NORMAL",
+          "level": 1,
+          "file": "charts\/u_mxv6xgdy_normal.json",
+          "notes": 48
+        }
+      ]
+    }
+  ]
 }
