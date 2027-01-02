@@ -27,6 +27,28 @@
           "notes": 363
         }
       ]
+    },
+    {
+      "id": "u_myct77pk",
+      "title": "Aleph-0",
+      "artist": "Leaf",
+      "charter": "31_EQ",
+      "bpm": 120,
+      "durationMs": 139691,
+      "color": "#FF4FD8",
+      "cover": "covers\/u_myct77pk.jpg",
+      "audio": "audio\/u_myct77pk.ogg",
+      "origin": "local",
+      "remoteId": "",
+      "charts": [
+        {
+          "difficulty": "NORMAL",
+          "level": 5,
+          "file": "charts\/u_myct77pk_normal.json",
+          "notes": 190
+        }
+      ],
+      "coverArtist": ""
     }
   ]
 }
